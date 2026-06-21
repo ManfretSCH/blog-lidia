@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Minutos de Oro · Primeros Auxilios</title>
+  <meta name="description" content="Guía editorial de primeros auxilios: conducta PAS, RCP, atragantamiento, hemorragias y quemaduras. Contenido basado en las guías AHA 2025, ERC 2025 y Cruz Roja." />
+  <meta name="author" content="[Nombre del grupo]" />
+
+  <!-- Tipografía: Fraunces (serif editorial) + Inter (sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Accesibilidad: salto al contenido -->
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <!-- Barra de progreso de lectura -->
+  <div class="progress" aria-hidden="true"><span class="progress__fill"></span></div>
+
+  <!-- ====================== CABECERA ====================== -->
+  <header class="site-header" id="top">
+    <div class="container nav">
+      <!-- EDITABLE: nombre del blog -->
+      <a class="nav__brand" href="#top" aria-label="Inicio">
+        <span class="cross" aria-hidden="true">✚</span>
+        <span class="nav__brand-text">Minutos<span class="nav__brand-thin"> de Oro</span></span>
+      </a>
+
+      <button class="nav__toggle" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav id="menu" class="nav__links" aria-label="Navegación principal">
+        <a class="nav__link" href="#importancia">Por qué importa</a>
+        <a class="nav__link" href="#guia">La guía</a>
+        <a class="nav__link" href="#evaluate">Evalúate</a>
+        <a class="nav__link" href="#recursos">Recursos</a>
+        <a class="nav__link nav__link--cta" href="#fuentes">Fuentes</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+
+    <!-- ====================== PORTADA ====================== -->
+    <section class="hero" id="inicio">
+      <div class="container hero__inner">
+        <p class="eyebrow"><span class="cross" aria-hidden="true">✚</span> Prevención de accidentes · Primeros auxilios</p>
+        <h1 class="hero__title">Los primeros<br /><em>minutos</em> deciden.</h1>
+        <p class="hero__lede">
+          Cuando ocurre una emergencia, la diferencia entre la vida y la muerte no la marca
+          el hospital: la marcas tú, en los primeros minutos, con las manos. Esta es una guía
+          esencial para saber <strong>qué hacer</strong> —y qué no— antes de que llegue la ayuda.
+        </p>
+        <div class="hero__cta">
+          <a class="btn btn--primary" href="#guia">Empezar la guía</a>
+          <a class="btn btn--ghost" href="#evaluate">Pon a prueba lo que sabes</a>
+        </div>
+
+        <!-- Detalle original: línea de electrocardiograma animada -->
+        <div class="ecg" aria-hidden="true">
+          <svg viewBox="0 0 1200 120" preserveAspectRatio="none" role="presentation">
+            <path class="ecg__line" d="M0,60 L260,60 L290,60 L305,30 L320,90 L335,20 L350,95 L365,60 L420,60 L600,60 L630,60 L645,34 L660,86 L675,18 L690,98 L705,60 L760,60 L980,60 L1010,60 L1025,38 L1040,82 L1055,24 L1070,92 L1085,60 L1200,60" />
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== AVISO DE EMERGENCIA ====================== -->
+    <aside class="emergency" role="note">
+      <div class="container emergency__inner">
+        <span class="emergency__icon cross" aria-hidden="true">✚</span>
+        <p class="emergency__text">
+          <strong>Ante una emergencia real, no leas: actúa.</strong>
+          Llama de inmediato al <a href="tel:112"><b>112</b></a>
+          <span class="emergency__note">(número europeo · usa 911 u otro según tu país)</span>.
+        </p>
+      </div>
+    </aside>
+
+    <!-- ====================== POR QUÉ IMPORTA ====================== -->
+    <section class="section" id="importancia">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="section__num">01</span>
+          <h2 class="section__title">Por qué cada minuto cuenta</h2>
+        </header>
+
+        <div class="lead reveal">
+          <p class="dropcap">
+            Un paro cardíaco puede ocurrir en cualquier lugar: en casa, en el trabajo, en plena calle.
+            El corazón se detiene y el cerebro deja de recibir oxígeno. A partir de ese instante
+            empieza una cuenta atrás silenciosa: el daño cerebral comienza en apenas
+            <strong>4 a 6 minutos</strong>. La ambulancia, por rápida que sea, casi nunca llega a tiempo.
+            Quien sí está a tiempo eres tú.
+          </p>
+        </div>
+
+        <div class="stat-grid reveal">
+          <div class="stat">
+            <span class="stat__num">7–10<span class="stat__unit">%</span></span>
+            <p class="stat__label">cae la probabilidad de sobrevivir por <strong>cada minuto</strong> sin RCP ni desfibrilación.</p>
+          </div>
+          <div class="stat">
+            <span class="stat__num">×2–3</span>
+            <p class="stat__label">multiplica la supervivencia la <strong>RCP iniciada por un testigo</strong> antes de que llegue la ayuda.</p>
+          </div>
+          <div class="stat">
+            <span class="stat__num">4–6<span class="stat__unit">min</span></span>
+            <p class="stat__label">es el tiempo en que el cerebro empieza a sufrir daños <strong>irreversibles</strong> sin oxígeno.</p>
+          </div>
+        </div>
+
+        <!-- Detalle original: gráfico "minutos de oro" -->
+        <figure class="survival reveal">
+          <figcaption class="survival__cap">
+            <span class="eyebrow"><span class="cross" aria-hidden="true">✚</span> Los minutos de oro</span>
+            La supervivencia frente al tiempo sin atención
+          </figcaption>
+          <div class="survival__chart">
+            <svg viewBox="0 0 720 320" role="img" aria-label="Gráfico que muestra cómo la probabilidad de supervivencia desciende rápidamente con cada minuto que pasa sin reanimación.">
+              <!-- ejes -->
+              <line class="axis" x1="60" y1="20" x2="60" y2="260" />
+              <line class="axis" x1="60" y1="260" x2="690" y2="260" />
+              <!-- líneas guía -->
+              <g class="grid">
+                <line x1="60" y1="80" x2="690" y2="80" />
+                <line x1="60" y1="140" x2="690" y2="140" />
+                <line x1="60" y1="200" x2="690" y2="200" />
+              </g>
+              <!-- etiquetas eje Y -->
+              <g class="axis-label">
+                <text x="48" y="25" text-anchor="end">100%</text>
+                <text x="48" y="145" text-anchor="end">50%</text>
+                <text x="48" y="264" text-anchor="end">0%</text>
+              </g>
+              <!-- etiquetas eje X -->
+              <g class="axis-label">
+                <text x="60" y="284" text-anchor="middle">0</text>
+                <text x="270" y="284" text-anchor="middle">3 min</text>
+                <text x="480" y="284" text-anchor="middle">6 min</text>
+                <text x="690" y="284" text-anchor="middle">10 min</text>
+              </g>
+              <!-- área + curva descendente -->
+              <path class="survival__area" d="M60,28 C170,70 230,150 340,190 C450,228 560,246 690,252 L690,260 L60,260 Z" />
+              <path class="survival__curve" d="M60,28 C170,70 230,150 340,190 C450,228 560,246 690,252" />
+              <!-- punto destacado -->
+              <circle class="survival__dot" cx="340" cy="190" r="6" />
+              <text class="survival__annot" x="350" y="178">Sin RCP, la ventana se cierra rápido</text>
+            </svg>
+          </div>
+          <p class="survival__src">Representación ilustrativa basada en datos de la American Heart Association (2025).</p>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ====================== LA GUÍA ====================== -->
+    <section class="section section--alt" id="guia">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="section__num">02</span>
+          <h2 class="section__title">La guía esencial</h2>
+        </header>
+        <p class="section__intro reveal">
+          Siete situaciones que cualquier persona adulta debería saber afrontar. No necesitas ser
+          sanitario: necesitas un método claro y la decisión de actuar.
+        </p>
+
+        <!-- 2.1 Conducta PAS -->
+        <article class="block reveal" id="pas">
+          <h3 class="block__title"><span class="block__kicker">Lo primero de todo</span> La conducta PAS</h3>
+          <p class="block__text">
+            Ante cualquier accidente, actúa en orden. Tres letras te dan el método para no
+            improvisar y no convertirte en una segunda víctima.
+          </p>
+          <ol class="steps">
+            <li class="step">
+              <span class="step__letter">P</span>
+              <h4 class="step__title">Proteger</h4>
+              <p class="step__text">Asegura el entorno antes de acercarte: corta la corriente, aleja el peligro, señaliza. Evita que se produzca un nuevo accidente.</p>
+            </li>
+            <li class="step">
+              <span class="step__letter">A</span>
+              <h4 class="step__title">Avisar</h4>
+              <p class="step__text">Llama al <strong>112</strong> (o número local). Di dónde estás, qué ha pasado y cuántas personas hay. No cuelgues hasta que te lo indiquen.</p>
+            </li>
+            <li class="step">
+              <span class="step__letter">S</span>
+              <h4 class="step__title">Socorrer</h4>
+              <p class="step__text">Atiende a la persona: comprueba si responde, si respira, y actúa según lo que encuentres. Primero lo más grave.</p>
+            </li>
+          </ol>
+        </article>
+
+        <!-- 2.2 Cadena de supervivencia — INFOGRAFÍA original -->
+        <article class="block reveal" id="cadena">
+          <h3 class="block__title"><span class="block__kicker">El mapa completo</span> La cadena de supervivencia</h3>
+          <p class="block__text">
+            Sobrevivir a un paro cardíaco no depende de un solo gesto, sino de una cadena de acciones
+            enlazadas. Si falla un eslabón, se debilita toda la cadena.
+          </p>
+
+          <figure class="chain">
+            <svg viewBox="0 0 1000 240" role="img" aria-label="Infografía de la cadena de supervivencia: 1) Reconocer y pedir ayuda, 2) RCP precoz, 3) Desfibrilación, 4) Cuidados avanzados.">
+              <!-- línea conectora -->
+              <line class="chain__link" x1="125" y1="92" x2="875" y2="92" />
+              <!-- eslabón 1 -->
+              <g class="chain__node">
+                <circle cx="125" cy="92" r="46" />
+                <text class="chain__icon" x="125" y="104">📞</text>
+                <text class="chain__step" x="125" y="166">01</text>
+                <text class="chain__label" x="125" y="190">Reconocer</text>
+                <text class="chain__sub" x="125" y="210">y llamar al 112</text>
+              </g>
+              <!-- eslabón 2 -->
+              <g class="chain__node">
+                <circle cx="375" cy="92" r="46" />
+                <text class="chain__icon" x="375" y="104">🫀</text>
+                <text class="chain__step" x="375" y="166">02</text>
+                <text class="chain__label" x="375" y="190">RCP precoz</text>
+                <text class="chain__sub" x="375" y="210">comprime sin parar</text>
+              </g>
+              <!-- eslabón 3 -->
+              <g class="chain__node">
+                <circle cx="625" cy="92" r="46" />
+                <text class="chain__icon" x="625" y="104">⚡</text>
+                <text class="chain__step" x="625" y="166">03</text>
+                <text class="chain__label" x="625" y="190">Desfibrilar</text>
+                <text class="chain__sub" x="625" y="210">usa un DEA</text>
+              </g>
+              <!-- eslabón 4 -->
+              <g class="chain__node">
+                <circle cx="875" cy="92" r="46" />
+                <text class="chain__icon" x="875" y="104">🚑</text>
+                <text class="chain__step" x="875" y="166">04</text>
+                <text class="chain__label" x="875" y="190">Cuidados</text>
+                <text class="chain__sub" x="875" y="210">avanzados</text>
+              </g>
+            </svg>
+          </figure>
+        </article>
+
+        <!-- 2.3 RCP -->
+        <article class="block reveal" id="rcp">
+          <h3 class="block__title"><span class="block__kicker">El gesto que salva</span> RCP en adultos</h3>
+          <p class="block__text">
+            Si la persona <strong>no responde y no respira con normalidad</strong> (o solo hace
+            boqueadas), está en paro cardíaco. Pide ayuda, que alguien traiga un DEA y empieza
+            las compresiones <em>ya</em>.
+          </p>
+          <ol class="proto">
+            <li class="proto__step"><span class="proto__n">1</span><div><strong>Comprueba.</strong> Llama a la persona y sacúdela suavemente por los hombros. Si no reacciona, ábrele la vía aérea y mira si respira durante 10 segundos.</div></li>
+            <li class="proto__step"><span class="proto__n">2</span><div><strong>Avisa.</strong> Llama al 112 (pon el altavoz) y pide un desfibrilador (DEA).</div></li>
+            <li class="proto__step"><span class="proto__n">3</span><div><strong>Coloca las manos.</strong> En el centro del pecho, talón de una mano y la otra encima, dedos entrelazados, brazos rectos y hombros sobre las manos.</div></li>
+            <li class="proto__step"><span class="proto__n">4</span><div><strong>Comprime fuerte y rápido.</strong> A una profundidad de <strong>5–6 cm</strong> y un ritmo de <strong>100–120 por minuto</strong>. Deja que el pecho vuelva a subir del todo entre compresión y compresión.</div></li>
+            <li class="proto__step"><span class="proto__n">5</span><div><strong>Combina (si sabes).</strong> 30 compresiones y 2 insuflaciones. Si no estás seguro de ventilar, haz <strong>solo compresiones</strong>, sin parar.</div></li>
+            <li class="proto__step"><span class="proto__n">6</span><div><strong>No pares.</strong> Continúa hasta que llegue el DEA o la ayuda, la persona reaccione, o no puedas más (releva a otra persona cada 2 minutos).</div></li>
+          </ol>
+          <p class="callout">
+            <span class="cross" aria-hidden="true">✚</span>
+            <span><strong>El truco del ritmo:</strong> comprime al compás de “La Macarena” o “Stayin’ Alive”. Ambas suenan a unas 100–120 pulsaciones por minuto, justo el ritmo correcto.</span>
+          </p>
+        </article>
+
+        <!-- 2.4 Tarjetas: PLS, atragantamiento, hemorragias, quemaduras -->
+        <!-- 2.4 Atragantamiento -->
+        <article class="block reveal" id="atragantamiento">
+          <h3 class="block__title"><span class="block__kicker">Cuando el aire no entra</span> Atragantamiento</h3>
+          <p class="block__text">
+            Un atragantamiento grave puede ser mortal en pocos minutos. La clave es reconocer rápido
+            si la obstrucción es leve —la persona tose— o grave, cuando ya no puede hacerlo.
+          </p>
+          <p class="signs"><strong>Señal de alarma:</strong> se lleva las manos al cuello, no puede toser, hablar ni respirar y la piel empieza a azularse.</p>
+          <p class="sublabel">Qué hacer</p>
+          <ol class="proto">
+            <li class="proto__step"><span class="proto__n">1</span><div><strong>Si tose con fuerza,</strong> anímala a seguir tosiendo. La tos es el mejor mecanismo para expulsar el objeto.</div></li>
+            <li class="proto__step"><span class="proto__n">2</span><div><strong>Si no puede toser ni respirar,</strong> colócate a su lado, inclínala hacia delante y da <strong>5 golpes secos entre los omóplatos</strong> con el talón de la mano.</div></li>
+            <li class="proto__step"><span class="proto__n">3</span><div><strong>Si no lo expulsa,</strong> haz <strong>5 compresiones abdominales</strong> (maniobra de Heimlich): abrázala por detrás, un puño entre el ombligo y el esternón, y comprime hacia dentro y arriba.</div></li>
+            <li class="proto__step"><span class="proto__n">4</span><div><strong>Alterna</strong> 5 golpes y 5 compresiones hasta que respire o llegue la ayuda.</div></li>
+            <li class="proto__step"><span class="proto__n">5</span><div><strong>Si pierde el conocimiento,</strong> bájala al suelo con cuidado, llama al 112 e inicia la RCP.</div></li>
+          </ol>
+          <p class="callout"><span class="cross" aria-hidden="true">✚</span><span><strong>Casos especiales:</strong> en embarazadas o personas con obesidad, las compresiones se hacen sobre el pecho, no en el abdomen. En bebés menores de 1 año: 5 golpes en la espalda y 5 compresiones en el pecho, nunca abdominales.</span></p>
+          <p class="sublabel">Evita</p>
+          <ul class="dont">
+            <li class="dont__item">Dar golpes en la espalda si la persona todavía puede toser.</li>
+            <li class="dont__item">Meter los dedos en la boca "a ciegas": puedes empujar el objeto más adentro.</li>
+            <li class="dont__item">Darle agua para "ayudar a tragar".</li>
+          </ul>
+        </article>
+
+        <!-- 2.5 Hemorragias -->
+        <article class="block reveal" id="hemorragias">
+          <h3 class="block__title"><span class="block__kicker">Detener la pérdida de sangre</span> Hemorragias graves</h3>
+          <p class="block__text">
+            Una hemorragia abundante puede provocar un shock en minutos. El objetivo es uno solo:
+            parar el sangrado cuanto antes.
+          </p>
+          <p class="sublabel">Qué hacer</p>
+          <ol class="proto">
+            <li class="proto__step"><span class="proto__n">1</span><div>Ponte guantes si puedes y tumba a la persona.</div></li>
+            <li class="proto__step"><span class="proto__n">2</span><div><strong>Presión directa:</strong> aprieta con fuerza sobre la herida con un paño o gasa limpios, sin soltar.</div></li>
+            <li class="proto__step"><span class="proto__n">3</span><div>Si la gasa se empapa, <strong>no la retires</strong>: pon otra encima y sigue presionando.</div></li>
+            <li class="proto__step"><span class="proto__n">4</span><div>Eleva la zona herida por encima del corazón, si no sospechas una fractura.</div></li>
+            <li class="proto__step"><span class="proto__n">5</span><div>Llama al <strong>112</strong> y mantén la presión hasta que llegue la ayuda.</div></li>
+          </ol>
+          <p class="signs"><strong>Señales de shock:</strong> palidez, piel fría y sudorosa, pulso rápido y débil, mareo o confusión. Si aparecen, tumba a la persona, eleva sus piernas, abrígala y no le des de beber.</p>
+          <p class="callout"><span class="cross" aria-hidden="true">✚</span><span><strong>Torniquete:</strong> solo como último recurso, en una hemorragia masiva de brazo o pierna que no se detiene con presión. Colócalo por encima de la herida, aprieta hasta que pare y <strong>anota la hora</strong>. Requiere formación.</span></p>
+          <p class="sublabel">Evita</p>
+          <ul class="dont">
+            <li class="dont__item">Retirar objetos clavados: pueden estar taponando la herida.</li>
+            <li class="dont__item">Usar algodón directamente sobre la herida.</li>
+            <li class="dont__item">Aplicar remedios caseros.</li>
+          </ul>
+        </article>
+
+        <!-- 2.6 Heridas -->
+        <article class="block reveal" id="heridas">
+          <h3 class="block__title"><span class="block__kicker">Limpiar y proteger</span> Heridas y cortes</h3>
+          <p class="block__text">
+            No toda herida es una urgencia, pero cualquiera puede infectarse si no se trata bien. Lo
+            primero es distinguir una herida leve de una que necesita atención médica.
+          </p>
+          <p class="signs"><strong>Acude a urgencias si:</strong> la herida es profunda o muy sucia, no deja de sangrar, sus bordes se separan (puede necesitar puntos), está en la cara o una articulación, es una mordedura, o tiene un objeto clavado.</p>
+          <p class="sublabel">Herida leve, paso a paso</p>
+          <ol class="proto">
+            <li class="proto__step"><span class="proto__n">1</span><div>Lávate las manos o ponte guantes.</div></li>
+            <li class="proto__step"><span class="proto__n">2</span><div>Limpia con agua y jabón o suero fisiológico, arrastrando la suciedad <strong>de dentro hacia fuera</strong>.</div></li>
+            <li class="proto__step"><span class="proto__n">3</span><div>Seca con cuidado y aplica un antiséptico (clorhexidina).</div></li>
+            <li class="proto__step"><span class="proto__n">4</span><div>Cubre con un apósito o gasa estéril y cámbialo a diario.</div></li>
+            <li class="proto__step"><span class="proto__n">5</span><div>Vigila los días siguientes señales de infección: enrojecimiento, calor, hinchazón, pus o fiebre.</div></li>
+          </ol>
+          <p class="callout"><span class="cross" aria-hidden="true">✚</span><span><strong>¿Objeto clavado</strong> (cristal, metal, una astilla grande)? No lo retires: inmovilízalo con gasas alrededor y acude a urgencias. Y comprueba que tienes la vacuna del tétanos al día.</span></p>
+          <p class="sublabel">Evita</p>
+          <ul class="dont">
+            <li class="dont__item">Usar algodón directamente: deja fibras en la herida.</li>
+            <li class="dont__item">Soplar sobre la herida.</li>
+            <li class="dont__item">Echar alcohol en heridas grandes o aplicar remedios caseros.</li>
+          </ul>
+        </article>
+
+        <!-- 2.7 Quemaduras -->
+        <article class="block reveal" id="quemaduras">
+          <h3 class="block__title"><span class="block__kicker">Enfriar, nunca empeorar</span> Quemaduras</h3>
+          <p class="block__text">
+            Lo que hagas en el primer minuto decide la gravedad de una quemadura. Y muchos "remedios
+            de toda la vida" hacen justo lo contrario de lo que conviene.
+          </p>
+          <p class="signs"><strong>Tres grados:</strong> 1.º enrojecimiento y dolor (como una insolación); 2.º aparecen ampollas; 3.º la piel queda blanca, acartonada o negra y, paradójicamente, duele menos porque se han dañado los nervios.</p>
+          <p class="sublabel">Qué hacer</p>
+          <ol class="proto">
+            <li class="proto__step"><span class="proto__n">1</span><div>Aleja a la persona de la fuente de calor con seguridad.</div></li>
+            <li class="proto__step"><span class="proto__n">2</span><div>Enfría la zona con <strong>agua corriente templada</strong> (no helada) durante <strong>10–20 minutos</strong>.</div></li>
+            <li class="proto__step"><span class="proto__n">3</span><div>Retira anillos, pulseras o ropa que no esté pegada a la piel, antes de que se hinche.</div></li>
+            <li class="proto__step"><span class="proto__n">4</span><div>Cubre con un paño limpio, gasa o film transparente, sin apretar.</div></li>
+            <li class="proto__step"><span class="proto__n">5</span><div>Acude a urgencias si es extensa (mayor que la palma de la mano), profunda, o afecta a cara, manos, pies, genitales o articulaciones; o si es en niños o personas mayores.</div></li>
+          </ol>
+          <p class="callout"><span class="cross" aria-hidden="true">✚</span><span><strong>Nunca</strong> apliques hielo, pasta de dientes, aceite o pomadas; no revientes las ampollas ni despegues la ropa adherida. En quemaduras <strong>eléctricas</strong>, corta antes la corriente; en <strong>químicas</strong>, lava con agua abundante durante varios minutos.</span></p>
+        </article>
+
+        <!-- 2.8 Fracturas y esguinces -->
+        <article class="block reveal" id="fracturas">
+          <h3 class="block__title"><span class="block__kicker">No mover de más</span> Fracturas y esguinces</h3>
+          <p class="block__text">
+            Tras un golpe fuerte no siempre es fácil saber si hay fractura. En la duda, trátalo como
+            si lo fuera: inmovilizar y no forzar.
+          </p>
+          <p class="signs"><strong>Señales de fractura:</strong> dolor intenso que aumenta al mover, deformidad o un ángulo "raro", hinchazón y hematoma, o incapacidad para mover o apoyar la zona.</p>
+          <p class="sublabel">Qué hacer</p>
+          <ol class="proto">
+            <li class="proto__step"><span class="proto__n">1</span><div>Inmoviliza la zona <strong>en la posición en que la encuentres</strong>. Nunca intentes recolocar el hueso.</div></li>
+            <li class="proto__step"><span class="proto__n">2</span><div>Aplica frío envuelto en un paño (nunca hielo directo) para el dolor y la hinchazón.</div></li>
+            <li class="proto__step"><span class="proto__n">3</span><div>No le des de comer ni de beber, por si necesitara cirugía.</div></li>
+            <li class="proto__step"><span class="proto__n">4</span><div>Si es un brazo, improvisa un cabestrillo; si es una pierna, no la muevas y espera a emergencias.</div></li>
+          </ol>
+          <p class="signs"><strong>¿Es un esguince (torcedura)?</strong> Aplica el método <strong>RICE</strong>: Reposo, Hielo 15–20 min, Compresión con un vendaje y Elevación de la zona. Evita cargar peso las primeras horas.</p>
+          <p class="callout"><span class="cross" aria-hidden="true">✚</span><span><strong>Fractura abierta</strong> (el hueso asoma o hay herida): no presiones sobre el hueso, cúbrelo con una gasa estéril sin tocarlo y controla el sangrado de alrededor. Si sospechas lesión de <strong>cuello o espalda</strong> (caída grande, accidente), no muevas a la persona salvo peligro vital: inmoviliza su cabeza y llama al 112.</span></p>
+        </article>
+
+        <!-- 2.9 Posición lateral de seguridad -->
+        <article class="block reveal" id="pls">
+          <h3 class="block__title"><span class="block__kicker">Proteger la vía aérea</span> Posición lateral de seguridad</h3>
+          <p class="block__text">
+            Si la persona está <strong>inconsciente pero respira con normalidad</strong>, el mayor
+            peligro es que su lengua o un vómito le bloqueen la respiración. La solución es colocarla
+            de lado.
+          </p>
+          <p class="sublabel">Qué hacer</p>
+          <ol class="proto">
+            <li class="proto__step"><span class="proto__n">1</span><div>Arrodíllate a su lado. Coloca el brazo más cercano a ti en ángulo recto, con la palma hacia arriba.</div></li>
+            <li class="proto__step"><span class="proto__n">2</span><div>Cruza su otro brazo sobre el pecho y apoya el dorso de su mano contra la mejilla.</div></li>
+            <li class="proto__step"><span class="proto__n">3</span><div>Flexiona su rodilla más alejada y, tirando de ella, gira a la persona hacia ti hasta dejarla de lado.</div></li>
+            <li class="proto__step"><span class="proto__n">4</span><div>Inclina su cabeza ligeramente hacia atrás para mantener la vía aérea abierta.</div></li>
+            <li class="proto__step"><span class="proto__n">5</span><div>Vigila que siga respirando. Si deja de hacerlo, ponla boca arriba e inicia la RCP.</div></li>
+          </ol>
+          <p class="callout"><span class="cross" aria-hidden="true">✚</span><span>Si <strong>no respira con normalidad</strong>, no uses esta posición: empieza la RCP de inmediato.</span></p>
+        </article>
+
+        <!-- 2.10 Otras situaciones -->
+        <article class="block reveal" id="otras">
+          <h3 class="block__title"><span class="block__kicker">Conviene saberlo</span> Otras situaciones frecuentes</h3>
+        </article>
+        <div class="cards reveal">
+          <article class="card">
+            <span class="card__icon" aria-hidden="true">😵</span>
+            <h3 class="card__title">Desmayo</h3>
+            <p class="card__text">Túmbala y eleva sus piernas; afloja la ropa y dale aire. Al recuperarse, que se incorpore despacio. Si no despierta en un minuto, comprueba la respiración y llama al 112.</p>
+          </article>
+          <article class="card">
+            <span class="card__icon" aria-hidden="true">🧠</span>
+            <h3 class="card__title">Convulsiones</h3>
+            <p class="card__text">Protege su cabeza con algo blando, aparta objetos peligrosos y cronometra. No la sujetes ni le metas nada en la boca. Al terminar, colócala de lado. Llama al 112 si dura más de 5 min, se repite o es la primera vez.</p>
+          </article>
+          <article class="card">
+            <span class="card__icon" aria-hidden="true">🩹</span>
+            <h3 class="card__title">Hemorragia nasal</h3>
+            <p class="card__text">Sentada y con la cabeza ligeramente hacia delante (nunca hacia atrás). Pinza la parte blanda de la nariz unos 10 minutos sin soltar. Si no para en 20 min, acude a urgencias.</p>
+          </article>
+          <article class="card">
+            <span class="card__icon" aria-hidden="true">🥵</span>
+            <h3 class="card__title">Golpe de calor</h3>
+            <p class="card__text">Lleva a la persona a un lugar fresco, quítale ropa y refréscala con agua y abanicándola. Si está consciente, dale agua a sorbos. Llama al 112 si hay confusión o pierde el conocimiento.</p>
+          </article>
+          <article class="card">
+            <span class="card__icon" aria-hidden="true">⚠️</span>
+            <h3 class="card__title">Intoxicación</h3>
+            <p class="card__text">Llama al 112 o a Toxicología e identifica el producto. No provoques el vómito salvo que te lo indiquen. Si es por gas o humo, saca a la persona al aire libre.</p>
+          </article>
+        </div>
+
+        <!-- 2.5 Qué NO hacer -->
+        <article class="block reveal" id="errores">
+          <h3 class="block__title"><span class="block__kicker">Mitos que hacen daño</span> Qué NO hacer</h3>
+          <ul class="dont">
+            <li class="dont__item">No muevas a un accidentado con posible lesión de columna, salvo peligro inminente.</li>
+            <li class="dont__item">No des de comer ni de beber a una persona inconsciente o que pueda necesitar cirugía.</li>
+            <li class="dont__item">No pongas nada en la boca de quien sufre una convulsión.</li>
+            <li class="dont__item">No retires objetos clavados: pueden estar conteniendo la hemorragia.</li>
+            <li class="dont__item">No apliques remedios caseros a las quemaduras.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ====================== EVALÚATE (QUIZ) ====================== -->
+    <section class="section" id="evaluate">
+      <div class="container container--narrow">
+        <header class="section__head reveal">
+          <span class="section__num">03</span>
+          <h2 class="section__title">Evalúate</h2>
+        </header>
+        <p class="section__intro reveal">
+          Ocho escenarios reales. Elige qué harías y descubre tu puntuación. No es para aprobar:
+          es para saber si actuarías bien cuando de verdad importe.
+        </p>
+
+        <div class="quiz reveal" id="quiz" aria-live="polite">
+          <!-- Generado por JavaScript -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== RECURSOS ====================== -->
+    <section class="section section--alt" id="recursos">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="section__num">04</span>
+          <h2 class="section__title">Recursos</h2>
+        </header>
+
+        <!-- Video -->
+        <article class="block reveal" id="video">
+          <h3 class="block__title"><span class="block__kicker">Míralo en acción</span> La RCP paso a paso</h3>
+          <p class="block__text">
+            Leer no es lo mismo que ver. Este video oficial de <strong>Cruz Roja</strong> muestra la
+            maniobra completa de RCP en una persona adulta.
+          </p>
+          <div class="video__frame">
+            <iframe
+              src="https://www.youtube-nocookie.com/embed/qlfwsYRMjSg"
+              title="RCP — Reanimación Cardiopulmonar en personas adultas (Cruz Roja)"
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen></iframe>
+          </div>
+          <p class="video__caption">
+            Fuente: Cruz Roja en Euskadi (canal oficial).
+            <a href="https://www.youtube.com/watch?v=qlfwsYRMjSg" target="_blank" rel="noopener">Ver en YouTube ↗</a>
+          </p>
+        </article>
+
+        <!-- Botiquín: checklist interactivo -->
+        <article class="block reveal" id="botiquin">
+          <h3 class="block__title"><span class="block__kicker">Prevenir también es preparar</span> Tu botiquín básico</h3>
+          <p class="block__text">
+            Marca lo que ya tienes en casa o en el trabajo. Tu progreso se guarda en este navegador.
+          </p>
+          <div class="checklist" id="checklist" data-storage="botiquin">
+            <div class="checklist__bar"><span class="checklist__fill"></span></div>
+            <p class="checklist__count"><span class="checklist__done">0</span> de <span class="checklist__total">0</span> elementos listos</p>
+            <ul class="checklist__list">
+              <li><label><input type="checkbox" /> <span>Guantes desechables</span></label></li>
+              <li><label><input type="checkbox" /> <span>Gasas estériles y vendas</span></label></li>
+              <li><label><input type="checkbox" /> <span>Esparadrapo y tiritas</span></label></li>
+              <li><label><input type="checkbox" /> <span>Antiséptico (clorhexidina)</span></label></li>
+              <li><label><input type="checkbox" /> <span>Tijeras y pinzas</span></label></li>
+              <li><label><input type="checkbox" /> <span>Suero fisiológico</span></label></li>
+              <li><label><input type="checkbox" /> <span>Manta térmica</span></label></li>
+              <li><label><input type="checkbox" /> <span>Teléfonos de emergencia visibles</span></label></li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Encuesta -->
+        <article class="block reveal" id="encuesta">
+          <h3 class="block__title"><span class="block__kicker">Tu opinión</span> Encuesta rápida</h3>
+          <p class="block__text">Dos preguntas. Nos ayudan a entender cuánta gente está preparada.</p>
+
+          <form class="survey" id="survey">
+            <fieldset class="survey__q">
+              <legend>1. Si alguien se desplomara ahora mismo a tu lado, ¿sabrías hacer una RCP?</legend>
+              <div class="survey__options">
+                <label><input type="radio" name="q1" value="si" required /> <span>Sí, con seguridad</span></label>
+                <label><input type="radio" name="q1" value="masomenos" /> <span>Más o menos</span></label>
+                <label><input type="radio" name="q1" value="no" /> <span>No sabría</span></label>
+              </div>
+            </fieldset>
+
+            <fieldset class="survey__q">
+              <legend>2. ¿Has hecho alguna vez un curso de primeros auxilios?</legend>
+              <div class="survey__options">
+                <label><input type="radio" name="q2" value="reciente" required /> <span>Sí, hace poco</span></label>
+                <label><input type="radio" name="q2" value="hace-tiempo" /> <span>Sí, hace años</span></label>
+                <label><input type="radio" name="q2" value="nunca" /> <span>Nunca</span></label>
+              </div>
+            </fieldset>
+
+            <button type="submit" class="btn btn--primary">Enviar respuesta</button>
+            <p class="survey__thanks" hidden></p>
+          </form>
+          <!-- NOTA PARA EL GRUPO: si quieren recoger respuestas reales, peguen aquí el "embed" de un
+               Google Forms y borren el formulario de arriba. Ver README.md. -->
+        </article>
+      </div>
+    </section>
+
+    <!-- ====================== FUENTES + MARCO PEDAGÓGICO ====================== -->
+    <section class="section" id="fuentes">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="section__num">05</span>
+          <h2 class="section__title">Fuentes y marco pedagógico</h2>
+        </header>
+
+        <div class="fuentes-grid">
+          <!-- Fuentes -->
+          <div class="reveal">
+            <h3 class="block__title block__title--sm">Fuentes oficiales y vigentes (2025)</h3>
+            <ul class="sources">
+              <li><a href="https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines" target="_blank" rel="noopener">American Heart Association — Guías de RCP y ACE 2025</a> <span>(actualización del 22 de octubre de 2025).</span></li>
+              <li><a href="https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-basic-life-support-guidelines" target="_blank" rel="noopener">European / Resuscitation Council — Guidelines 2025, Soporte Vital Básico en adultos</a>.</li>
+              <li><a href="https://www.cruzroja.es/prevencion/hogar_02.html" target="_blank" rel="noopener">Cruz Roja — La conducta PAS y primeros auxilios</a>.</li>
+              <li><a href="https://www.youtube.com/watch?v=qlfwsYRMjSg" target="_blank" rel="noopener">Cruz Roja en Euskadi — Video oficial de RCP en adultos</a>.</li>
+              <li><a href="https://medlineplus.gov/spanish/firstaid.html" target="_blank" rel="noopener">MedlinePlus en español (Biblioteca Nacional de Medicina, EE. UU.) — Primeros auxilios</a>.</li>
+            </ul>
+            <p class="disclaimer">
+              <span class="cross" aria-hidden="true">✚</span>
+              Este material es <strong>educativo</strong> y no sustituye una formación certificada en
+              primeros auxilios. Ante una emergencia, llama siempre al número de emergencias.
+            </p>
+          </div>
+
+          <!-- Ficha pedagógica -->
+          <div class="reveal">
+            <h3 class="block__title block__title--sm">Ficha de la actividad</h3>
+            <dl class="ficha">
+              <div class="ficha__row"><dt>Módulo</dt><dd>TIC en el proceso de Enseñanza-Aprendizaje</dd></div>
+              <div class="ficha__row"><dt>Resultado de aprendizaje</dt><dd>Crear contenidos digitales accesibles que faciliten el aprendizaje y su evaluación.</dd></div>
+              <div class="ficha__row"><dt>Contenido conceptual</dt><dd>Primeros auxilios: conducta PAS y cadena de supervivencia.</dd></div>
+              <div class="ficha__row"><dt>Contenido procedimental</dt><dd>Aplicar la secuencia de RCP y la atención básica ante emergencias.</dd></div>
+              <div class="ficha__row"><dt>Contenido actitudinal</dt><dd>Actuar con serenidad, orden y responsabilidad ante un accidente.</dd></div>
+              <div class="ficha__row"><dt>Público destinatario</dt><dd>Adultos en reconversión laboral (30–45 años).</dd></div>
+            </dl>
+            <p class="ficha__note">Edita esta ficha con los datos exactos de tu RA. Ver <code>README.md</code>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ====================== PIE ====================== -->
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div class="site-footer__brand">
+        <span class="cross" aria-hidden="true">✚</span>
+        <span>Minutos de Oro</span>
+      </div>
+      <p class="credits">
+        <!-- EDITABLE: integrantes del grupo -->
+        Un proyecto de <strong>[Integrante 1]</strong>, <strong>[Integrante 2]</strong> y
+        <strong>[Integrante 3]</strong>.<br />
+        Actividad 4 · Módulo TIC en el proceso de Enseñanza-Aprendizaje.
+      </p>
+      <p class="site-footer__legal">
+        Contenido educativo basado en fuentes oficiales (AHA 2025, ERC 2025, Cruz Roja). © <span id="year"></span>
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

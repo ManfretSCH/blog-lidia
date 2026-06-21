@@ -1,0 +1,6 @@
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Configuración local de Claude Code (no es parte del sitio)
+.claude/
