@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Primeros auxilios">
+  <rect width="64" height="64" rx="14" fill="#b23a2e"/>
+  <path d="M27 13 H37 V27 H51 V37 H37 V51 H27 V37 H13 V27 H27 Z" fill="#faf8f3"/>
+</svg>

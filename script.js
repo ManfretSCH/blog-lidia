@@ -229,7 +229,7 @@
         "La levantas y la sientas en una silla"
       ],
       correct: 2,
-      feedback: "<strong>No la sujetes ni le metas nada en la boca.</strong> Protege su cabeza, retira peligros y cronometra; al terminar, ponla de lado. Llama al 112 si dura más de 5 minutos."
+      feedback: "<strong>No la sujetes ni le metas nada en la boca.</strong> Protege su cabeza, retira peligros y cronometra; al terminar, ponla de lado. Llama al 141 si dura más de 5 minutos."
     }
   ];
 

@@ -93,7 +93,7 @@ ningún servidor. Si necesitáis recoger respuestas reales (recomendado para la 
 - **MedlinePlus en español** (Biblioteca Nacional de Medicina, EE. UU.).
 
 Datos clave usados: RCP a **100–120 compresiones/min**, profundidad **5–6 cm**, **30:2** o solo con las
-manos; conducta **PAS**; número de emergencias **112** (o el local, p. ej. 911).
+manos; conducta **PAS**; número de emergencias de Paraguay **141** (SEME, emergencias médicas · Policía 911 · Bomberos 132).
 
 ---
 
@@ -103,7 +103,7 @@ manos; conducta **PAS**; número de emergencias **112** (o el local, p. ej. 911)
 |-----------------------------------|-----------------------------------------------|
 | Textos                            | Toda la guía (PAS, RCP, atragantamiento…)     |
 | Infografía propia                 | *Cadena de supervivencia* (SVG a medida)      |
-| Recurso interactivo               | Quiz de 5 escenarios con puntuación           |
+| Recurso interactivo               | Quiz de 8 escenarios con puntuación           |
 | Evaluación del aprendizaje        | El mismo quiz auto-corregido                  |
 | Encuesta                          | Sección *Encuesta rápida*                     |
 | Video                             | Video oficial de Cruz Roja incrustado         |
